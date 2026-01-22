@@ -1,0 +1,16 @@
+--insert into employee_details values(1, 'sourabh', 'gawhane', 'sourabh@gmail.com', '8329887388', '2023-05-28', 25000, 1, 'Yes',	'Mechanical Engineer'),
+--(2, 'sagar', 'patel', 'sagar@gmail.com', '8329887218', '2023-05-28', 35000, 1, 'Yes',	'Mechanical Engineer'),(3, 'aman', 'patil', 'aman@gmail.com', '8329887218', '2023-05-28', 45000, 1, 'Yes',	'Mechanical Engineer'),
+--(4, 'amit', 'mane', 'amit@gmail.com', '8329887218', '2023-05-28', 40000, 1, 'Yes',	'Mechanical Engineer'),(5, 'amol', 'gaur', 'amol@gmail.com', '8329887218', '2023-05-28', 40000, 1, 'Yes',	'Mechanical Engineer')
+--update employee_details set salary=salary+salary*0.08 where jobtitle = 'HR Manager' returning*
+--select * from employee_details where salary between 30000 and 50000
+--select firstname as name, lastname as surname from employee_details
+--select * from employee_details where firstname like 'a%'
+--select * from employee_details order by Employeeid limit 5
+--alter table emp rename to employeee_database
+--alter table employeee_database rename firstname to name
+--select * from employee_details where firstname like 'a%'
+--select * from employee_details orderby employeeid
+--update employeee_database set state = null where isactive='True'
+--alter table employeee_database add column state varchar
+--alter table employeee_database drop state
+--alter table employeee_database alter column state set data type char(20)
